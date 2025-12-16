@@ -1,0 +1,136 @@
+.read-the-docs {
+  color: #eeeaea;
+}
+
+.h1 {
+  margin-left: 20px
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #2e3031;
+}
+
+.app {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  min-height: 100vh;
+}
+
+/* CREATE SUPPORT CASE (VENSTRE) */
+.Create-Case {
+  background: #6f6f6f;
+  padding: 5px;
+  border-radius: 8px;
+  border: 2px solid #8a8a8a;
+  width: 80%;
+}
+
+
+/* SEARCH */
+.search {
+  margin-bottom: 15px;
+  margin-left: 20px;
+  padding: 8px;
+  width: 100%;
+}
+
+/* FORM (CreateCase) */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input,
+textarea,
+select,
+button {
+  padding: 8px;
+  font-size: 14px;
+}
+
+button {
+  background: #00b5d8;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* CASE LIST */
+.case-list {
+  width: 40%;
+}
+
+.case {
+  background: #6f6f6f;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  border: 2px solid transparent;
+  margin-left: 10px;
+  width: 230px;
+}
+
+.case:hover {
+  background: #807f7f;
+}
+
+.case.active {
+  border: 2px solid #cfcfcf;
+  background: #7a7a7a;
+}
+
+.case-meta p {
+  margin: 4px 0;
+  font-size: 0.85rem;
+  line-height: 1.3;
+}
+
+
+/* CASE DETAILS (HØYRE SIDE) */
+.case-details {
+  width: 100%;
+  background: #555;
+  padding: 70px;
+  border-radius: 8px;
+  border: 2px solid #8a8a8a; /*  GRÅ RAMME */
+  
+}
+
+.case-details.empty {
+  color: #ccc;
+  font-style: italic;
+  border: 2px dashed #777;
+}
+
+.case-details h2 {
+  margin-top: 0;
+}
+
+.case-details .description {
+  margin: 15px 0;
+  line-height: 1.4;
+}
+
+/* DELETE BUTTON */
+.delete-button {
+  margin-top: 20px;
+  background: #e53935;
+  color: white;
+  padding: 10px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.delete-button:hover {
+  background: #c62828;
+}
+
